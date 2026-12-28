@@ -67,6 +67,28 @@ function Index() {
         </div>
       </section>
 
+      <section id="assinar" className="px-6 py-20 sm:py-24">
+        <div className="mx-auto max-w-md text-center">
+          <p className="text-xs uppercase tracking-[0.35em] text-primary">Seu convite está aqui</p>
+          <h2 className="mt-4 font-display text-4xl sm:text-5xl">Seu acesso exclusivo começa aqui.</h2>
+          <p className="mt-4 text-muted-foreground">Entre para o meu espaço VIP e acompanhe os conteúdos reservados para assinantes.</p>
+          <div className="glass mt-10 rounded-3xl p-8 text-left">
+            <p className="text-xs uppercase tracking-[0.3em] text-primary">{plan.name}</p>
+            <p className="mt-3 font-display text-5xl">{formatBRL(plan.priceCents)}<span className="font-sans text-base text-muted-foreground"> /mês</span></p>
+            <ul className="mt-6 space-y-3">
+              {plan.benefits.map((b) => (
+                <li key={b} className="flex gap-3"><span className="text-primary">♥</span>{b}</li>
+              ))}
+            </ul>
+            <a href={siteConfig.checkoutUrl} className="bg-cta mt-8 block w-full rounded-full py-5 text-center font-bold tracking-wider text-primary-foreground transition hover:scale-[1.02]">
+              ASSINAR AGORA
+            </a>
+            <p className="mt-4 text-center text-xs text-muted-foreground">Pagamento via Pix • Confira as condições na finalização</p>
+          </div>
+          <p className="mt-6 text-xs text-muted-foreground">Conteúdo destinado exclusivamente a maiores de 18 anos.</p>
+        </div>
+      </section>
+
       <section className="px-6 py-20 sm:py-24">
         <div className="mx-auto max-w-5xl">
           <div className="mx-auto max-w-2xl text-center">
@@ -172,27 +194,7 @@ function Index() {
         </div>
       </section>
 
-      <section id="assinar" className="px-6 py-20 sm:py-24">
-        <div className="mx-auto max-w-md text-center">
-          <p className="text-xs uppercase tracking-[0.35em] text-primary">Seu convite está aqui</p>
-          <h2 className="mt-4 font-display text-4xl sm:text-5xl">Seu acesso exclusivo começa aqui.</h2>
-          <p className="mt-4 text-muted-foreground">Entre para o meu espaço VIP e acompanhe os conteúdos reservados para assinantes.</p>
-          <div className="glass mt-10 rounded-3xl p-8 text-left">
-            <p className="text-xs uppercase tracking-[0.3em] text-primary">{plan.name}</p>
-            <p className="mt-3 font-display text-5xl">{formatBRL(plan.priceCents)}<span className="font-sans text-base text-muted-foreground"> /mês</span></p>
-            <ul className="mt-6 space-y-3">
-              {plan.benefits.map((b) => (
-                <li key={b} className="flex gap-3"><span className="text-primary">♥</span>{b}</li>
-              ))}
-            </ul>
-            <a href={siteConfig.checkoutUrl} className="bg-cta mt-8 block w-full rounded-full py-5 text-center font-bold tracking-wider text-primary-foreground transition hover:scale-[1.02]">
-              ASSINAR AGORA
-            </a>
-            <p className="mt-4 text-center text-xs text-muted-foreground">Pagamento via Pix • Confira as condições na finalização</p>
-          </div>
-          <p className="mt-6 text-xs text-muted-foreground">Conteúdo destinado exclusivamente a maiores de 18 anos.</p>
-        </div>
-      </section>
+
 
       <footer className="border-t border-border px-6 py-10 text-center text-xs text-muted-foreground">
         <p>Conteúdo restrito a maiores de 18 anos.</p>
